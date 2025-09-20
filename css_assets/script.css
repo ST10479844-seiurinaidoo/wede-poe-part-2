@@ -1,0 +1,173 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body Styling */
+body {
+    background: linear-gradient(135deg, #e6ffe6, #ffffff, #fff8dc); /* light green → white → light solar yellow */
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    font-size: 16px;
+}
+
+/* Header */
+header {
+    background-color: #006400; /* Dark Green */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #FFD700; /* Solar Yellow */
+}
+
+header img {
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Navigation Hover & Active Effects */
+nav ul li a:hover {
+    background-color: #FFD700; /* Solar Yellow */
+    color: #006400; /* Dark Green text */
+    transform: scale(1.05);
+}
+
+nav ul li a:active {
+    background-color: #03b54a; /* Bright Green */
+    color: #fff;
+    transform: scale(0.95);
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    margin: 20px 0 10px;
+    color: #006400; /* Dark Green */
+}
+
+h1 {
+    border-bottom: 2px solid #FFD700; /* Solar Yellow underline */
+    padding-bottom: 5px;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* Images */
+img {
+    margin: 10px;
+    border: 3px solid #03b54a; /* Green border */
+    border-radius: 8px;
+}
+
+/* Lists */
+ul {
+    margin: 10px 0 20px 40px;
+    color: #333;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    background-color: #FFD700; /* Solar Yellow */
+    color: #006400; /* Dark Green text */
+    text-align: center;
+    border-top: 4px solid #03b54a; /* Bright Green */
+    font-weight: 600;
+}
+
+/* Contact Form Styling */
+form {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #ffffff;
+    border: 2px solid #03b54a; /* Bright Green border */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Labels */
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #006400; /* Dark Green */
+}
+
+/* Input fields & text area */
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+/* Focus effect */
+form input:focus,
+form textarea:focus {
+    border-color: #03b54a; /* Green highlight */
+    box-shadow: 0 0 5px rgba(3, 181, 74, 0.4);
+    outline: none;
+}
+
+/* Button */
+form button {
+    background-color: #FFD700; /* Solar Yellow */
+    color: #006400; /* Dark Green text */
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover & Active */
+form button:hover {
+    background-color: #03b54a; /* Bright Green */
+    color: #fff;
+}
+
+form button:active {
+    background-color: #006400; /* Dark Green */
+    color: #FFD700;
+    transform: scale(0.95);
+}
